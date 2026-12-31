@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bloodhound"
+  short_description: "Profile Node.js hotspots and test Blood speedups"
+  default_prompt: "Use $bloodhound to profile a Node.js workload and verify a Blood WebAssembly optimization."

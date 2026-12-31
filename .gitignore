@@ -1,0 +1,7 @@
+*.wasm
+*.cpuprofile
+.blood/
+.bloodhound/
+node_modules/
+.env*
+demo/AGENTS.md

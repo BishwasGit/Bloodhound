@@ -1,0 +1,31 @@
+namespace demo
+
+@export("count_primes")
+pub fn count_primes(limit: i32) -> i32 {
+    let count: i32 = 0
+    let n: i32 = 2
+    while n <= limit {
+        let d: i32 = 2
+        while d * d <= n && n % d != 0 {
+            d += 1
+        }
+        if d * d > n { count += 1 }
+        n += 1
+    }
+    count
+}
+
+@export("bit_total")
+pub fn bit_total(limit: i32) -> i32 {
+    let total: i32 = 0
+    let n: i32 = 0
+    while n < limit {
+        let x = n
+        while x > 0 {
+            x = x & (x - 1)
+            total += 1
+        }
+        n += 1
+    }
+    total
+}
